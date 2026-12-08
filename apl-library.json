@@ -1,0 +1,20 @@
+{
+  "name": "tatf",
+  "package": "tatf",
+  "version": "1.0.0",
+  "title": "مكتبة tatf للغة APL",
+  "description": "مكتبة truce للغة APL. كلمات عربية للغة APL تلف حزمة truce.",
+  "entry": "tatf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tatf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tatf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tatf"
+}
